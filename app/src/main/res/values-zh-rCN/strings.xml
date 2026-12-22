@@ -56,6 +56,7 @@
 
     <!-- Service Errors -->
     <string name="error_vpn_denied">VPN 权限被拒绝</string>
+    <string name="error_vpn_permission_required">请打开 Mishka，点按「启动」并授予 VPN 权限</string>
     <string name="error_vpn_no_selected_apps">请至少选择一个已安装且不是 Mishka 的应用，再启动 VPN</string>
     <string name="error_generic_start_failed">启动失败: %1$s</string>
     <string name="error_foreground_failed">前台服务启动失败: %1$s</string>
@@ -188,6 +189,7 @@
     <string name="proxy_sort_delay">延迟</string>
     <string name="proxy_sort_reverse">倒序</string>
     <string name="proxy_test_group_delay">测试延迟</string>
+    <string name="proxy_cancel_test">取消测速</string>
     <string name="proxy_test_node_delay">测试节点延迟</string>
     <string name="proxy_fixed">已固定到此节点</string>
     <string name="proxy_unfix">解除固定，恢复自动选择</string>

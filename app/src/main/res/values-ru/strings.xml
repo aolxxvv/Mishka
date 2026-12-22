@@ -56,6 +56,7 @@
 
     <!-- Service Errors -->
     <string name="error_vpn_denied">В доступе к VPN отказано</string>
+    <string name="error_vpn_permission_required">Откройте Mishka и нажмите «Запустить», чтобы разрешить подключение к VPN.</string>
     <string name="error_generic_start_failed">Ошибка запуска: %1$s</string>
     <string name="error_foreground_failed">Не удалось запустить службу переднего плана: %1$s</string>
     <string name="error_no_active_profile">Нет активной подписки. Пожалуйста, импортируйте подписку перед запуском прокси.</string>
@@ -189,6 +190,7 @@
     <string name="proxy_sort_delay">По задержке</string>
     <string name="proxy_sort_reverse">В обратном порядке</string>
     <string name="proxy_test_group_delay">Проверить задержку</string>
+    <string name="proxy_cancel_test">Отменить проверку</string>
     <string name="proxy_test_node_delay">Проверить задержку узла</string>
     <string name="proxy_fixed">Зафиксировано на этом узле</string>
     <string name="proxy_unfix">Открепить, вернуть автовыбор</string>
